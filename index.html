@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shiva Khatri — Grade 11 Computer Science student, aspiring AI Engineer and beginner developer.">
+  <meta name="author" content="Shiva Khatri">
+  <title>Shiva Khatri | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
+  <div class="grid-background"></div>
+
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">SK<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#github" class="nav-link">GitHub</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <button class="theme-toggle" id="themeToggle"
+        aria-label="Switch color theme" title="Change theme">
+        <span id="themeIcon">🌙</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section container" id="home">
+      <div class="hero-content reveal">
+        <div class="availability">
+          <span class="status-dot"></span>
+          Student Developer • Learning and Building
+        </div>
+
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1>Shiva <span class="gradient-text">Khatri.</span></h1>
+        <h2 class="hero-role">Aspiring <span id="typingText"></span><span class="cursor">|</span></h2>
+
+        <p class="hero-description">
+          A Grade 11 Computer Science student passionate about technology,
+          creativity and building useful digital experiences.
+          I'm exploring the world of coding, AI, apps, games and websites.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/shivasiddhant7-boop"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="#about">Discover More ↓</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="profile-orbit orbit-one"></div>
+        <div class="profile-orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="profile-image-wrap">
+            <img src="assets/profile.jpg" alt="Shiva Khatri"
+                 class="profile-image"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+            <div class="profile-fallback">SK</div>
+          </div>
+          <div class="profile-card-info">
+            <span class="profile-label">THE PERSON BEHIND THE CODE</span>
+            <h3>Shiva Khatri</h3>
+            <p>Learning • Creating • Innovating</p>
+          </div>
+          <div class="floating-tag tag-code"> &lt;/&gt; Developer</div>
+          <div class="floating-tag tag-ai">✦ AI Explorer</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <span class="section-kicker">GET TO KNOW ME</span>
+        <h2>About <span class="gradient-text">Me</span></h2>
+        <p>A little introduction to my journey and interests.</p>
+      </div>
+
+      <div class="about-grid">
+        <article class="about-card glass-card reveal">
+          <span class="card-icon">👨‍💻</span>
+          <h3>Who I Am</h3>
+          <p>
+            I'm Shiva Khatri, a Grade 11 Computer Science student from Nepal.
+            I enjoy exploring technology and learning how digital products
+            are designed and developed.
+          </p>
+        </article>
+
+        <article class="about-card glass-card reveal">
+          <span class="card-icon">🚀</span>
+          <h3>My Ambition</h3>
+          <p>
+            My long-term goal is to become an AI Engineer.
+            I want to understand artificial intelligence and use technology
+            to create meaningful and innovative solutions.
+          </p>
+        </article>
+
+        <article class="about-card glass-card reveal">
+          <span class="card-icon">💡</span>
+          <h3>My Interests</h3>
+          <p>
+            I am interested in web development, app development,
+            game development, UI design, artificial intelligence
+            and discovering new technologies.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section container" id="education">
+      <div class="section-heading reveal">
+        <span class="section-kicker">MY ACADEMIC JOURNEY</span>
+        <h2>Education & <span class="gradient-text">Achievements</span></h2>
+        <p>Every step is part of my learning journey.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-year">Nursery – UKG</span>
+            <h3>New Environment Secondary School</h3>
+            <p>My first step into education.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-year">Grade 1 – 6</span>
+            <h3>Gyan Punj Bidhya Mandir Secondary School</h3>
+            <p>Building my academic foundation.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-year">Grade 7 – 10</span>
+            <h3>Dream Vision School of Pharsatikar</h3>
+            <p>Completed my secondary-level schooling.</p>
+            <div class="achievement-tags">
+              <span>BLE Grade 8: GPA 3.86</span>
+              <span>SEE Grade 10: GPA 3.92</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-year">Currently • Grade 11</span>
+            <h3>Everest English Boarding Secondary School</h3>
+            <p>Studying Computer Science and developing my technology skills.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <div class="section-heading reveal">
+        <span class="section-kicker">WHAT I'M LEARNING</span>
+        <h2>My <span class="gradient-text">Skills</span></h2>
+        <p>Skills I'm developing step by step.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card glass-card reveal">
+          <span class="skill-icon">🌐</span>
+          <h3>HTML</h3>
+          <p>Web page structure</p>
+          <span class="skill-level">Learning</span>
+        </div>
+        <div class="skill-card glass-card reveal">
+          <span class="skill-icon">🎨</span>
+          <h3>CSS</h3>
+          <p>Styling and layouts</p>
+          <span class="skill-level">Learning</span>
+        </div>
+        <div class="skill-card glass-card reveal">
+          <span class="skill-icon">⚡</span>
+          <h3>JavaScript</h3>
+          <p>Interactive websites</p>
+          <span class="skill-level">Exploring</span>
+        </div>
+        <div class="skill-card glass-card reveal">
+          <span class="skill-icon">🤖</span>
+          <h3>Artificial Intelligence</h3>
+          <p>Future learning goal</p>
+          <span class="skill-level">Exploring</span>
+        </div>
+        <div class="skill-card glass-card reveal">
+          <span class="skill-icon">🧠</span>
+          <h3>Problem Solving</h3>
+          <p>Logical thinking</p>
+          <span class="skill-level">Developing</span>
+        </div>
+        <div class="skill-card glass-card reveal">
+          <span class="skill-icon">✨</span>
+          <h3>Creative Design</h3>
+          <p>Ideas and visual concepts</p>
+          <span class="skill-level">Developing</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section container" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-kicker">MY CREATIVE WORK</span>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+        <p>Things I've built and ideas I'm working towards.</p>
+      </div>
+
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Development</button>
+        <button class="filter-btn" data-filter="ideas">Ideas</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card glass-card reveal" data-category="web">
+          <div class="project-art project-art-one">01</div>
+          <div class="project-content">
+            <span class="project-type">WEB DEVELOPMENT</span>
+            <h3>Personal Portfolio</h3>
+            <p>
+              My personal website showcasing my education,
+              interests, skills and developer journey.
+            </p>
+            <div class="project-tech">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <a href="#home" class="project-link">You're viewing it ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal" data-category="ideas">
+          <div class="project-art project-art-two">02</div>
+          <div class="project-content">
+            <span class="project-type">FUTURE PROJECT</span>
+            <h3>AI-Powered Application</h3>
+            <p>
+              An idea for a useful application that explores
+              how AI can make everyday tasks easier.
+            </p>
+            <div class="project-tech">
+              <span>AI</span><span>Creativity</span><span>Learning</span>
+            </div>
+            <span class="project-link coming-soon">Coming Soon</span>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal" data-category="ideas">
+          <div class="project-art project-art-three">03</div>
+          <div class="project-content">
+            <span class="project-type">FUTURE PROJECT</span>
+            <h3>Game Development</h3>
+            <p>
+              Exploring ideas for creating fun and interactive
+              games while learning development skills.
+            </p>
+            <div class="project-tech">
+              <span>Games</span><span>Design</span><span>Code</span>
+            </div>
+            <span class="project-link coming-soon">Coming Soon</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GITHUB -->
+    <section class="section container" id="github">
+      <div class="section-heading reveal">
+        <span class="section-kicker">OPEN SOURCE JOURNEY</span>
+        <h2>My <span class="gradient-text">GitHub</span></h2>
+        <p>Explore my public profile and repositories.</p>
+      </div>
+
+      <div class="github-profile glass-card reveal">
+        <div class="github-avatar-wrap">
+          <img id="githubAvatar" src="" alt="GitHub profile picture">
+        </div>
+        <div class="github-info">
+          <span class="github-label">GITHUB PROFILE</span>
+          <h3 id="githubName">Loading profile...</h3>
+          <a id="githubUsername" href="https://github.com/shivasiddhant7-boop"
+             target="_blank" rel="noopener noreferrer">@shivasiddhant7-boop</a>
+          <p id="githubBio">Fetching public profile information...</p>
+          <div class="github-stats">
+            <span><strong id="repoCount">—</strong> Repositories</span>
+            <span><strong id="followerCount">—</strong> Followers</span>
+            <span><strong id="followingCount">—</strong> Following</span>
+          </div>
+          <a class="btn btn-primary github-button"
+             href="https://github.com/shivasiddhant7-boop"
+             target="_blank" rel="noopener noreferrer">Visit GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="repo-heading">
+        <h3>Public Repositories</h3>
+        <span>Latest projects from GitHub</span>
+      </div>
+      <div class="repos-grid" id="reposGrid">
+        <p class="github-message">Loading repositories...</p>
+      </div>
+      <p class="github-note" id="githubNote">
+        Public GitHub data loads automatically when you have an internet connection.
+      </p>
+    </section>
+
+    <!-- GOALS -->
+    <section class="section container" id="goals">
+      <div class="goal-box glass-card reveal">
+        <span class="section-kicker">LOOKING AHEAD</span>
+        <h2>Dream Big. <span class="gradient-text">Build Bigger.</span></h2>
+        <p>
+          My journey has just started. I want to keep learning,
+          experiment with new technologies, build useful projects
+          and grow into an AI Engineer.
+        </p>
+        <a href="#contact" class="btn btn-primary">Let's Connect ↗</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <div class="section-heading reveal">
+        <span class="section-kicker">GET IN TOUCH</span>
+        <h2>Let's <span class="gradient-text">Connect</span></h2>
+        <p>Have an idea or want to talk about technology? Reach out.</p>
+      </div>
+
+      <div class="contact-card glass-card reveal">
+        <div class="contact-item">
+          <span>📧</span>
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:shivakhatri2066@gmail.com">shivakhatri2066@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span>💻</span>
+          <div>
+            <h3>GitHub</h3>
+            <a href="https://github.com/shivasiddhant7-boop"
+               target="_blank" rel="noopener noreferrer">
+              github.com/shivasiddhant7-boop
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#home" class="logo">SK<span>.</span></a>
+      <p>Designed and built by Shiva Khatri.</p>
+      <p>© <span id="currentYear"></span> All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+</body>
+</html>
